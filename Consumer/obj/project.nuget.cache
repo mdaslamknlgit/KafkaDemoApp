@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "CiIOC7xIUcY=",
+  "success": true,
+  "projectFilePath": "/home/mdaslamknl/Desktop/MdAslam/Kafka/Code/KafkaLearning/KafkaDemoApp/Consumer/Consumer.csproj",
+  "expectedPackageFiles": [
+    "/home/mdaslamknl/.nuget/packages/confluent.kafka/2.12.0/confluent.kafka.2.12.0.nupkg.sha512",
+    "/home/mdaslamknl/.nuget/packages/librdkafka.redist/2.12.0/librdkafka.redist.2.12.0.nupkg.sha512",
+    "/home/mdaslamknl/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "/home/mdaslamknl/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.22/microsoft.netcore.app.host.linux-x64.8.0.22.nupkg.sha512",
+    "/home/mdaslamknl/.nuget/packages/microsoft.netcore.app.ref/8.0.22/microsoft.netcore.app.ref.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
